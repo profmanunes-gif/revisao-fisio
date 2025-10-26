@@ -1,0 +1,5 @@
+{
+  "name": "FisioQuiz AI",
+  "description": "An interactive AI-powered application for high school students to review human physiology systems. Choose a system and engage in a question-and-answer session with an AI tutor to reinforce your knowledge.",
+  "requestFramePermissions": []
+}
